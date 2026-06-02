@@ -1,0 +1,17 @@
+.zim-animation {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 16px 0 24px;
+}
+
+.zim-animation__iframe {
+  width: 100%;
+  max-width: 720px;
+  height: 420px;
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.08);
+  background: #f4f3ec;
+}
